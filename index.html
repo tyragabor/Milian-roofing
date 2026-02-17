@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milian LLC | Trusted Local Roofing</title>
+    <style>
+        :root {
+            --navy: #1a2b48;
+            --orange: #f36d21;
+            --light-grey: #f4f7f6;
+            --text: #333;
+        }
+
+        body { font-family: Arial, sans-serif; margin: 0; color: var(--text); line-height: 1.6; }
+        
+        /* Navigation */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; background: white; border-bottom: 2px solid var(--light-grey); position: sticky; top: 0; z-index: 100; }
+        .logo { font-weight: bold; font-size: 24px; color: var(--navy); }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: var(--navy); font-weight: bold; }
+        .cta-btn { background: var(--orange); color: white !important; padding: 10px 20px; border-radius: 5px; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1635839831411-663f9129d892?auto=format&fit=crop&q=80&w=1200'); 
+                background-size: cover; height: 500px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; }
+        .hero h1 { font-size: 48px; margin-bottom: 10px; }
+        .hero p { font-size: 20px; margin-bottom: 25px; }
+
+        /* Services Cards */
+        .section { padding: 60px 10%; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+        .card { padding: 30px; background: var(--light-grey); border-radius: 10px; border-bottom: 5px solid var(--navy); }
+        .card h3 { color: var(--navy); }
+
+        /* Form Section */
+        .form-container { background: var(--navy); color: white; padding: 60px 10%; display: flex; flex-wrap: wrap; gap: 40px; }
+        .form-box { flex: 1; min-width: 300px; background: white; padding: 30px; border-radius: 10px; color: var(--text); }
+        input, select, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; font-size: 16px; }
+        .submit-btn { width: 100%; background: var(--orange); color: white; border: none; padding: 15px; font-size: 18px; font-weight: bold; cursor: pointer; border-radius: 5px; }
+
+        /* Footer */
+        footer { padding: 40px 10%; background: #eee; text-align: center; }
+        .big-phone { font-size: 32px; color: var(--orange); text-decoration: none; font-weight: bold; }
+
+        @media (max-width: 768px) { .hero h1 { font-size: 32px; } }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">MILIAN LLC</div>
+    <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#contact" class="cta-btn">Free Inspection</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Milian LLC: Your Trusted Local Roofers</h1>
+    <p>Simple. Honest. Quality Work.</p>
+    <a href="#contact" class="cta-btn" style="text-decoration: none; padding: 15px 30px;">Schedule Free Inspection</a>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>🔍 Free Inspection</h3>
+            <p>Detailed reports with photos. No cost, no obligation to you.</p>
+        </div>
+        <div class="card">
+            <h3>🛠️ Repairs & Emergency</h3>
+            <p>Leak patching and storm damage response. Fast and reliable.</p>
+        </div>
+        <div class="card">
+            <h3>🏠 New Roofs</h3>
+            <p>Full replacements and upgrades. Built to last for decades.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="form-container">
+    <div style="flex: 1; min-width: 300px;">
+        <h2>Ready for a Free Inspection?</h2>
+        <p>Fill out the form and we'll call you today. Or just give us a ring!</p>
+        <p><strong>Available Monday - Saturday</strong></p>
+    </div>
+    
+    <div class="form-box">
+        <form>
+            <label>Your Name</label>
+            <input type="text" placeholder="Full Name" required>
+            
+            <label>Phone Number</label>
+            <input type="tel" placeholder="(555) 000-0000" required>
+            
+            <label>Property Address</label>
+            <input type="text" placeholder="123 Main St" required>
+            
+            <label>What do you need?</label>
+            <select>
+                <option>Free Inspection</option>
+                <option>Leaking / Repair</option>
+                <option>New Roof Quote</option>
+            </select>
+            
+            <button type="submit" class="submit-btn">Schedule My Inspection</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>Questions? Call us directly:</p>
+    <a href="tel:555123667" class="big-phone">(555) 123-667</a>
+    <p>&copy; 2026 Milian LLC Roofing. Licensed & Insured.</p>
+</footer>
+
+</body>
+</html>
